@@ -961,6 +961,7 @@ body {
 }
 
 /* Remove gradient background for cards that provide an image */
+.project-card.cctech .project-image,
 .project-card.smarte .project-image,
 .project-card.synced .project-image,
 .project-card.teachfx .project-image,
